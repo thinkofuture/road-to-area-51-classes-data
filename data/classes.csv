@@ -1,0 +1,14 @@
+code,id,name,stamp_cost,unlock_method,role,overall_tier,solo_tier,squad_4p_tier,capabilities,best_partners,hook,buy_tip
+01,grey,Grey,unlock,completion_reward,Stealth,S,S,S,alien,trucker|medic,Aliens ignore you + Night Sight,Unlocked free after beating Road to Area 51 once — aliens ignore you until provoked.
+02,medic,Medic,75,stamps,Support,S,B,S,heal,trucker|tinfoil,2× revive & heal + 2 Medkits,Best #1 purchase (75 Stamps) for Duo and 4-Player Truck squads.
+03,trucker,Trucker,250,stamps,Driver,S,A,S,fuel,medic|tinfoil,-30% fuel burn & +10 speed,Core convoy driver — cuts fuel burn 30% over long desert highways.
+04,tinfoil,Tinfoil,250,stamps,Anti-Alien,S,S,S,alien|loot,medic|trucker,Alien wall-scan & -25% dmg,"Best 250-Stamp all-rounder for Alien Tech, wall vision, and alien defense."
+05,lazarus,Lazarus,500,stamps,Clutch,A,S,A,heal,trucker|tinfoil,1× shockwave self-revive,"Expensive (500 Stamps), but the #1 safety net for Solo endgame runs."
+06,juggernaut,Juggernaut,500,stamps,Tank,A,A,S,combat,medic|trucker,-50% dmg & knockback immune,"500 Stamps — armored boss tank (-50% damage taken), watch the -10% speed."
+07,sharpshooter,Sharpshooter,250,stamps,DPS,A,A,A,combat,juggernaut|medic,+25% headshot & 4× rifle,Best 250-Stamp pure damage dealer if you land reliable headshots.
+08,scavenger,Scavenger,175,stamps,Loot,A,S,A,loot,trucker|hustler,Loot wall-vision & +5 slots,High-value 175-Stamp pick — speeds up every town stop & carry capacity.
+09,hustler,Hustler,250,stamps,Economy,A,A,A,loot,scavenger|trucker,1.5× trade value & +100 cash,Snowballs team cash early with 1.5× trading post sell value.
+10,mechanic,Mechanic,75,stamps,Upgrades,B,S,B,fuel,medic|scavenger,-25% upgrade cost & +25 scrap,Best #1 purchase (75 Stamps) for Solo runs — cheap early truck armor.
+11,firebug,Firebug,175,stamps,Crowd DPS,B,B,A,combat,medic|juggernaut,3 refilling Molotovs & 2× burn,"Strong wave clear at 175 Stamps, slightly weaker vs single bosses."
+12,vampire,Vampire,375,stamps,High-Risk,B,B,B,combat,medic|grey,Lifesteal + night speed (sun burn),High skill ceiling (375 Stamps) — daylight burn punishes careless stops.
+13,survivor,Survivor,0,starter_free,Starter,C,C,C,,medic|mechanic,Free default — zero buffs,Default free class — swap to Medic or Mechanic as soon as you hit 75 Stamps.

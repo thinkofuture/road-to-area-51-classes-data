@@ -1,0 +1,24 @@
+{
+  "name": "road-to-area-51-classes-data",
+  "version": "1.0.0",
+  "type": "module",
+  "description": "Machine-readable Roblox Road to Area 51 (Dec 2026) class stats, Stamp costs, Solo/4P Squad tier ratings (JSON/CSV), and convoy synergy solver.",
+  "main": "./src/squad-solver.mjs",
+  "exports": {
+    ".": "./src/squad-solver.mjs",
+    "./data": "./data/classes.json"
+  },
+  "scripts": {
+    "test": "node --test test/squad-solver.test.mjs"
+  },
+  "keywords": [
+    "roblox",
+    "road-to-area-51",
+    "tier-list",
+    "game-data",
+    "squad-builder",
+    "dataset"
+  ],
+  "homepage": "https://bylab.app/road-to-area-51-tier-list/",
+  "license": "MIT"
+}

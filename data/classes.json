@@ -1,0 +1,372 @@
+{
+  "game": "Road to Area 51 (Roblox)",
+  "verified_date": "2026-12-14",
+  "total_classes": 13,
+  "interactive_tool_url": "https://bylab.app/road-to-area-51-tier-list/",
+  "disclaimer": "Unofficial fan-made dataset. Not affiliated with Roblox Corporation or the Road to Area 51 developers.",
+  "classes": [
+    {
+      "id": "grey",
+      "code": "01",
+      "name": "Grey",
+      "stamp_cost": null,
+      "unlock_method": "completion_reward",
+      "cost_text": "Completion Reward (Beat Game Once)",
+      "role": "Stealth",
+      "hook": "Aliens ignore you + Night Sight",
+      "tiers": {
+        "overall": "S",
+        "solo": "S",
+        "squad_4p": "S"
+      },
+      "capabilities": [
+        "alien"
+      ],
+      "best_partners": [
+        "trucker",
+        "medic"
+      ],
+      "buy_tip": "Unlocked free after beating Road to Area 51 once — aliens ignore you until provoked.",
+      "perks": [
+        "Passive stealth: aliens completely ignore you unless you attack them first",
+        "Built-in Night Sight makes dark desert stretches and interiors easy to read",
+        "Safest endgame scout for late Area 51 compounds and risky supply grabs"
+      ]
+    },
+    {
+      "id": "medic",
+      "code": "02",
+      "name": "Medic",
+      "stamp_cost": 75,
+      "unlock_method": "stamps",
+      "cost_text": "75 Stamps",
+      "role": "Support",
+      "hook": "2× revive & heal + 2 Medkits",
+      "tiers": {
+        "overall": "S",
+        "solo": "B",
+        "squad_4p": "S"
+      },
+      "capabilities": [
+        "heal"
+      ],
+      "best_partners": [
+        "trucker",
+        "tinfoil"
+      ],
+      "buy_tip": "Best #1 purchase (75 Stamps) for Duo and 4-Player Truck squads.",
+      "perks": [
+        "Revives downed teammates 2× faster during boss sieges and night ambushes",
+        "Heals yourself and allies at 2× speed",
+        "Starts every run with 2 First Aid Kits in inventory"
+      ]
+    },
+    {
+      "id": "trucker",
+      "code": "03",
+      "name": "Trucker",
+      "stamp_cost": 250,
+      "unlock_method": "stamps",
+      "cost_text": "250 Stamps",
+      "role": "Driver",
+      "hook": "-30% fuel burn & +10 speed",
+      "tiers": {
+        "overall": "S",
+        "solo": "A",
+        "squad_4p": "S"
+      },
+      "capabilities": [
+        "fuel"
+      ],
+      "best_partners": [
+        "medic",
+        "tinfoil"
+      ],
+      "buy_tip": "Core convoy driver — cuts fuel burn 30% over long desert highways.",
+      "perks": [
+        "30% lower truck fuel consumption while driving",
+        "+10 top truck speed to outrun night hordes and reach safe stops faster",
+        "Starts every run with a free Gas Can"
+      ]
+    },
+    {
+      "id": "tinfoil",
+      "code": "04",
+      "name": "Tinfoil",
+      "stamp_cost": 250,
+      "unlock_method": "stamps",
+      "cost_text": "250 Stamps",
+      "role": "Anti-Alien",
+      "hook": "Alien wall-scan & -25% dmg",
+      "tiers": {
+        "overall": "S",
+        "solo": "S",
+        "squad_4p": "S"
+      },
+      "capabilities": [
+        "alien",
+        "loot"
+      ],
+      "best_partners": [
+        "medic",
+        "trucker"
+      ],
+      "buy_tip": "Best 250-Stamp all-rounder for Alien Tech, wall vision, and alien defense.",
+      "perks": [
+        "Highlights aliens through walls so your crew avoids surprise ambushes",
+        "Finds high-value Alien Tech much more reliably during town stops",
+        "Reduces incoming damage from alien attacks by 25%"
+      ]
+    },
+    {
+      "id": "lazarus",
+      "code": "05",
+      "name": "Lazarus",
+      "stamp_cost": 500,
+      "unlock_method": "stamps",
+      "cost_text": "500 Stamps",
+      "role": "Clutch",
+      "hook": "1× shockwave self-revive",
+      "tiers": {
+        "overall": "A",
+        "solo": "S",
+        "squad_4p": "A"
+      },
+      "capabilities": [
+        "heal"
+      ],
+      "best_partners": [
+        "trucker",
+        "tinfoil"
+      ],
+      "buy_tip": "Expensive (500 Stamps), but the #1 safety net for Solo endgame runs.",
+      "perks": [
+        "Automatically self-revives once per run upon taking lethal damage",
+        "Triggers a defensive shockwave blast when standing back up",
+        "Prevents sudden solo run wipes during late-game boss encounters"
+      ]
+    },
+    {
+      "id": "juggernaut",
+      "code": "06",
+      "name": "Juggernaut",
+      "stamp_cost": 500,
+      "unlock_method": "stamps",
+      "cost_text": "500 Stamps",
+      "role": "Tank",
+      "hook": "-50% dmg & knockback immune",
+      "tiers": {
+        "overall": "A",
+        "solo": "A",
+        "squad_4p": "S"
+      },
+      "capabilities": [
+        "combat"
+      ],
+      "best_partners": [
+        "medic",
+        "trucker"
+      ],
+      "buy_tip": "500 Stamps — armored boss tank (-50% damage taken), watch the -10% speed.",
+      "perks": [
+        "Spawns with heavy helmet and armor plates (-50% damage taken)",
+        "Completely immune to flinching and knockback from boss slams",
+        "Trade-off: moves 10% slower, so pair with Trucker or Medic in squads"
+      ]
+    },
+    {
+      "id": "sharpshooter",
+      "code": "07",
+      "name": "Sharpshooter",
+      "stamp_cost": 250,
+      "unlock_method": "stamps",
+      "cost_text": "250 Stamps",
+      "role": "DPS",
+      "hook": "+25% headshot & 4× rifle",
+      "tiers": {
+        "overall": "A",
+        "solo": "A",
+        "squad_4p": "A"
+      },
+      "capabilities": [
+        "combat"
+      ],
+      "best_partners": [
+        "juggernaut",
+        "medic"
+      ],
+      "buy_tip": "Best 250-Stamp pure damage dealer if you land reliable headshots.",
+      "perks": [
+        "+25% headshot damage bonus melts tough enemies and bosses",
+        "Steady scope aim with minimal sway at long range",
+        "Starts every run equipped with a Scout Rifle (4× Scope)"
+      ]
+    },
+    {
+      "id": "scavenger",
+      "code": "08",
+      "name": "Scavenger",
+      "stamp_cost": 175,
+      "unlock_method": "stamps",
+      "cost_text": "175 Stamps",
+      "role": "Loot",
+      "hook": "Loot wall-vision & +5 slots",
+      "tiers": {
+        "overall": "A",
+        "solo": "S",
+        "squad_4p": "A"
+      },
+      "capabilities": [
+        "loot"
+      ],
+      "best_partners": [
+        "trucker",
+        "hustler"
+      ],
+      "buy_tip": "High-value 175-Stamp pick — speeds up every town stop & carry capacity.",
+      "perks": [
+        "Highlights lootable items and containers through walls",
+        "Starts with a Hiking Pack granting +5 extra inventory slots",
+        "Starts every run with a Crowbar for early melee defense"
+      ]
+    },
+    {
+      "id": "hustler",
+      "code": "09",
+      "name": "Hustler",
+      "stamp_cost": 250,
+      "unlock_method": "stamps",
+      "cost_text": "250 Stamps",
+      "role": "Economy",
+      "hook": "1.5× trade value & +100 cash",
+      "tiers": {
+        "overall": "A",
+        "solo": "A",
+        "squad_4p": "A"
+      },
+      "capabilities": [
+        "loot"
+      ],
+      "best_partners": [
+        "scavenger",
+        "trucker"
+      ],
+      "buy_tip": "Snowballs team cash early with 1.5× trading post sell value.",
+      "perks": [
+        "Trading posts give 1.5× buy/sell value on loot runs",
+        "Starts every run with +100 bonus cash right at the lobby",
+        "Accelerates weapon, ammo, and medkit scaling for the whole crew"
+      ]
+    },
+    {
+      "id": "mechanic",
+      "code": "10",
+      "name": "Mechanic",
+      "stamp_cost": 75,
+      "unlock_method": "stamps",
+      "cost_text": "75 Stamps",
+      "role": "Upgrades",
+      "hook": "-25% upgrade cost & +25 scrap",
+      "tiers": {
+        "overall": "B",
+        "solo": "S",
+        "squad_4p": "B"
+      },
+      "capabilities": [
+        "fuel"
+      ],
+      "best_partners": [
+        "medic",
+        "scavenger"
+      ],
+      "buy_tip": "Best #1 purchase (75 Stamps) for Solo runs — cheap early truck armor.",
+      "perks": [
+        "All truck upgrades cost 25% less scrap throughout the run",
+        "Starts every run with +25 bonus scrap",
+        "Gets solo vehicles armored and upgraded far earlier than default"
+      ]
+    },
+    {
+      "id": "firebug",
+      "code": "11",
+      "name": "Firebug",
+      "stamp_cost": 175,
+      "unlock_method": "stamps",
+      "cost_text": "175 Stamps",
+      "role": "Crowd DPS",
+      "hook": "3 refilling Molotovs & 2× burn",
+      "tiers": {
+        "overall": "B",
+        "solo": "B",
+        "squad_4p": "A"
+      },
+      "capabilities": [
+        "combat"
+      ],
+      "best_partners": [
+        "medic",
+        "juggernaut"
+      ],
+      "buy_tip": "Strong wave clear at 175 Stamps, slightly weaker vs single bosses.",
+      "perks": [
+        "Starts with 3 Molotovs that automatically refill over time",
+        "Fire spreads between tightly grouped desert hordes",
+        "Fire burns 2× stronger/faster for quick wave clear"
+      ]
+    },
+    {
+      "id": "vampire",
+      "code": "12",
+      "name": "Vampire",
+      "stamp_cost": 375,
+      "unlock_method": "stamps",
+      "cost_text": "375 Stamps",
+      "role": "High-Risk",
+      "hook": "Lifesteal + night speed (sun burn)",
+      "tiers": {
+        "overall": "B",
+        "solo": "B",
+        "squad_4p": "B"
+      },
+      "capabilities": [
+        "combat"
+      ],
+      "best_partners": [
+        "medic",
+        "grey"
+      ],
+      "buy_tip": "High skill ceiling (375 Stamps) — daylight burn punishes careless stops.",
+      "perks": [
+        "Combat & melee hits restore health (lifesteal)",
+        "Faster movement speed at night and starts with a Cane",
+        "Major drawback: takes burn damage when exposed to direct sunlight"
+      ]
+    },
+    {
+      "id": "survivor",
+      "code": "13",
+      "name": "Survivor",
+      "stamp_cost": 0,
+      "unlock_method": "starter_free",
+      "cost_text": "Free (Default)",
+      "role": "Starter",
+      "hook": "Free default — zero buffs",
+      "tiers": {
+        "overall": "C",
+        "solo": "C",
+        "squad_4p": "C"
+      },
+      "capabilities": [],
+      "best_partners": [
+        "medic",
+        "mechanic"
+      ],
+      "buy_tip": "Default free class — swap to Medic or Mechanic as soon as you hit 75 Stamps.",
+      "perks": [
+        "Unlocked free by default for every new Road to Area 51 player",
+        "Zero passive buffs, discounts, or bonus starting gear",
+        "Only meant for your first 1–2 Stamp runs before buying a 75-Stamp class"
+      ]
+    }
+  ]
+}
