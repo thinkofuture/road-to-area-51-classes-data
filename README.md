@@ -17,13 +17,13 @@ Machine-readable dataset (`JSON` & `CSV`) and zero-dependency ESM squad/unlock s
 | **Rocket Scientist** | 750 Stamps | Space Key | **S** | A | **S** | Unlocks the secret Rocket / Grey Matter Moon Ending & Space Alien weapons |
 | **Speedster** | 400 Stamps | Speedrun | **S** | **S** | A | High movement & travel speed boost (+20% truck fuel burn) |
 | **Lazarus** | 500 Stamps | Clutch | A | **S** | A | 1× automatic shockwave self-revive per run |
-| **Juggernaut** | 500 Stamps | Tank | A | A | **S** | -50% dmg taken & knockback immune (-10% move speed) |
+| **Juggernaut** | 500 Stamps | Tank | B | C | B | Starter 50% DR & knockback immune (mid-game armor matches 50% DR; -10% speed) |
 | **Sharpshooter** | 250 Stamps | DPS | A | A | A | +25% headshot damage + Scout Rifle (4× Scope) |
 | **Scavenger** | 175 Stamps | Loot | A | **S** | A | Loot wall-vision, +5 inventory slots, Crowbar |
 | **Hustler** | 250 Stamps | Economy | A | A | A | 1.5× trading post value + 100 starting cash |
 | **Mechanic** | 75 Stamps | Upgrades | B | **S** | B | -25% truck upgrade scrap cost + 25 starting scrap |
 | **Firebug** | 175 Stamps | Crowd DPS | B | B | B | 3 refilling Molotovs & 2× burn damage |
-| **Vampire** | 250 Stamps | Sustain | B | B | C | Night HP regen & lifesteal (takes sun damage) |
+| **Vampire** | 375 Stamps | Sustain DPS | **S** | **S** | A | Gunshots & melee hits both trigger lifesteal (late-game boss sustain) |
 | **Survivor** | Free | Starter | C | C | C | Baseline default starter class |
 
 ## Best 4-Player Convoy Loadout (750 Stamps Total)

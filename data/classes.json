@@ -211,11 +211,11 @@
       "unlock_method": "stamps",
       "cost_text": "500 Stamps",
       "role": "Tank",
-      "hook": "-50% dmg & knockback immune",
+      "hook": "Early 50% DR & knockback immune",
       "tiers": {
-        "overall": "A",
-        "solo": "A",
-        "squad_4p": "S"
+        "overall": "B",
+        "solo": "C",
+        "squad_4p": "B"
       },
       "capabilities": [
         "combat"
@@ -224,11 +224,11 @@
         "medic",
         "trucker"
       ],
-      "buy_tip": "500 Stamps — armored boss tank (-50% damage taken), watch the -10% speed.",
+      "buy_tip": "500 Stamps — any class can grab 50% damage reduction armor by mid-game, so Vampire (375) or Speedster (400) give better value unless you specifically want knockback immunity.",
       "perks": [
-        "Spawns with heavy helmet and armor plates (-50% damage taken)",
+        "Spawns with heavy helmet and armor plates (-50% early damage taken)",
         "Completely immune to flinching and knockback from boss slams",
-        "Trade-off: moves 10% slower, so pair with Trucker or Medic in squads"
+        "Major caveat: every class can get 50% damage reduction from mid-game armor, leaving Juggernaut stuck with a -10% movement speed penalty"
       ]
     },
     {
@@ -378,25 +378,26 @@
       "stamp_cost": 375,
       "unlock_method": "stamps",
       "cost_text": "375 Stamps",
-      "role": "High-Risk",
-      "hook": "Lifesteal + night speed (sun burn)",
+      "role": "Sustain DPS",
+      "hook": "Gun & melee lifesteal (boss sustain)",
       "tiers": {
-        "overall": "B",
-        "solo": "B",
-        "squad_4p": "B"
+        "overall": "S",
+        "solo": "S",
+        "squad_4p": "A"
       },
       "capabilities": [
-        "combat"
+        "combat",
+        "heal"
       ],
       "best_partners": [
         "medic",
-        "grey"
+        "trucker"
       ],
-      "buy_tip": "High skill ceiling (375 Stamps) — daylight burn punishes careless stops.",
+      "buy_tip": "Top late-game carry (375 Stamps) — gunshots and melee hits both heal you, making boss fights hard to lose despite daylight burn.",
       "perks": [
-        "Combat & melee hits restore health (lifesteal)",
+        "Both gunshots and melee hits restore health, delivering massive late-game boss sustain",
         "Faster movement speed at night and starts with a Cane",
-        "Major drawback: takes burn damage when exposed to direct sunlight"
+        "Trade-off: takes burn damage in direct sunlight, easily offset once you pick up guns and mid-game armor"
       ]
     },
     {

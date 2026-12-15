@@ -37,6 +37,6 @@ test('rankByMode splits overall S-Tier cleanly', () => {
   const overall = rankByMode('overall');
   assert.deepEqual(
     overall.S.map((c) => c.id),
-    ['grey', 'medic', 'trucker', 'tinfoil', 'rocket_scientist', 'speedster']
+    ['grey', 'medic', 'trucker', 'tinfoil', 'rocket_scientist', 'speedster', 'vampire']
   );
 });
