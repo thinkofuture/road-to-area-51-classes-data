@@ -2,8 +2,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { CLASSES, evaluateSquad, rankByMode, recommendUnlocks } from '../src/squad-solver.mjs';
 
-test('dataset includes all 13 verified Road to Area 51 classes', () => {
-  assert.equal(CLASSES.length, 13);
+test('dataset includes all 15 verified Road to Area 51 classes', () => {
+  assert.equal(CLASSES.length, 15);
   const ids = new Set(CLASSES.map((c) => c.id));
   assert.ok(ids.has('grey'));
   assert.ok(ids.has('medic'));
@@ -37,6 +37,6 @@ test('rankByMode splits overall S-Tier cleanly', () => {
   const overall = rankByMode('overall');
   assert.deepEqual(
     overall.S.map((c) => c.id),
-    ['grey', 'medic', 'trucker', 'tinfoil']
+    ['grey', 'medic', 'trucker', 'tinfoil', 'rocket_scientist', 'speedster']
   );
 });

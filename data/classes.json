@@ -1,7 +1,8 @@
 {
   "game": "Road to Area 51 (Roblox)",
-  "verified_date": "2026-12-14",
-  "total_classes": 13,
+  "update": "Update 1",
+  "verified_date": "2026-12-16",
+  "total_classes": 15,
   "interactive_tool_url": "https://bylab.app/road-to-area-51-tier-list/",
   "disclaimer": "Unofficial fan-made dataset. Not affiliated with Roblox Corporation or the Road to Area 51 developers.",
   "classes": [
@@ -116,6 +117,62 @@
         "Highlights aliens through walls so your crew avoids surprise ambushes",
         "Finds high-value Alien Tech much more reliably during town stops",
         "Reduces incoming damage from alien attacks by 25%"
+      ]
+    },
+    {
+      "id": "rocket_scientist",
+      "code": "14",
+      "name": "Rocket Scientist",
+      "stamp_cost": 750,
+      "unlock_method": "stamps",
+      "cost_text": "750 Stamps (Update 1)",
+      "role": "Space Key",
+      "hook": "Unlocks Rocket Ending & Moon route",
+      "tiers": {
+        "overall": "S",
+        "solo": "A",
+        "squad_4p": "S"
+      },
+      "capabilities": [
+        "alien"
+      ],
+      "best_partners": [
+        "trucker",
+        "medic"
+      ],
+      "buy_tip": "750 Stamps (Update 1) — mandatory to launch the secret Rocket / Grey Matter Moon Ending and access Space Alien weapons.",
+      "perks": [
+        "Only class able to operate the roadside Rocket launch terminal and trigger the secret Rocket / Grey Matter Moon Ending",
+        "Unlocks the Space and Half Moon safe zone route featuring unlimited-ammo Alien weapons like the Raygun",
+        "Top endgame progression pick for fast Stamp grinding and Mothership / Moon speedruns"
+      ]
+    },
+    {
+      "id": "speedster",
+      "code": "15",
+      "name": "Speedster",
+      "stamp_cost": 400,
+      "unlock_method": "stamps",
+      "cost_text": "400 Stamps (Update 1)",
+      "role": "Speedrun",
+      "hook": "High speed boost (+20% fuel burn)",
+      "tiers": {
+        "overall": "S",
+        "solo": "S",
+        "squad_4p": "A"
+      },
+      "capabilities": [
+        "combat"
+      ],
+      "best_partners": [
+        "trucker",
+        "medic"
+      ],
+      "buy_tip": "400 Stamps (Update 1) — S-Tier speedrun pick; offset the ~20% extra truck fuel burn with gas stops or a Trucker.",
+      "perks": [
+        "High movement and travel speed boost built for faster clears and efficient Stamp farming",
+        "Outruns night ambushes and reaches desert stops far quicker than baseline classes",
+        "Trade-off: adds roughly 20% extra truck fuel consumption, so plan extra fuel stops or pair with Trucker"
       ]
     },
     {

@@ -3,6 +3,8 @@ code,id,name,stamp_cost,unlock_method,role,overall_tier,solo_tier,squad_4p_tier,
 02,medic,Medic,75,stamps,Support,S,B,S,heal,trucker|tinfoil,2× revive & heal + 2 Medkits,Best #1 purchase (75 Stamps) for Duo and 4-Player Truck squads.
 03,trucker,Trucker,250,stamps,Driver,S,A,S,fuel,medic|tinfoil,-30% fuel burn & +10 speed,Core convoy driver — cuts fuel burn 30% over long desert highways.
 04,tinfoil,Tinfoil,250,stamps,Anti-Alien,S,S,S,alien|loot,medic|trucker,Alien wall-scan & -25% dmg,"Best 250-Stamp all-rounder for Alien Tech, wall vision, and alien defense."
+14,rocket_scientist,Rocket Scientist,750,stamps,Space Key,S,A,S,alien,trucker|medic,Unlocks Rocket Ending & Moon route,750 Stamps (Update 1) — mandatory to launch the secret Rocket / Grey Matter Moon Ending and access Space Alien weapons.
+15,speedster,Speedster,400,stamps,Speedrun,S,S,A,combat,trucker|medic,High speed boost (+20% fuel burn),400 Stamps (Update 1) — S-Tier speedrun pick; offset the ~20% extra truck fuel burn with gas stops or a Trucker.
 05,lazarus,Lazarus,500,stamps,Clutch,A,S,A,heal,trucker|tinfoil,1× shockwave self-revive,"Expensive (500 Stamps), but the #1 safety net for Solo endgame runs."
 06,juggernaut,Juggernaut,500,stamps,Tank,A,A,S,combat,medic|trucker,-50% dmg & knockback immune,"500 Stamps — armored boss tank (-50% damage taken), watch the -10% speed."
 07,sharpshooter,Sharpshooter,250,stamps,DPS,A,A,A,combat,juggernaut|medic,+25% headshot & 4× rifle,Best 250-Stamp pure damage dealer if you land reliable headshots.

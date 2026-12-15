@@ -1,12 +1,12 @@
 # Road to Area 51 Classes Data & Convoy Squad Solver (Dec 2026)
 
-Machine-readable dataset (`JSON` & `CSV`) and zero-dependency ESM squad/unlock solver for all **13 classes** in Roblox **Road to Area 51** — powering the interactive web companion at **[bylab.app/road-to-area-51-tier-list](https://bylab.app/road-to-area-51-tier-list/)**.
+Machine-readable dataset (`JSON` & `CSV`) and zero-dependency ESM squad/unlock solver for all **15 classes** (Update 1) in Roblox **Road to Area 51** — powering the interactive web companion at **[bylab.app/road-to-area-51-tier-list](https://bylab.app/road-to-area-51-tier-list/)**.
 
 > **Interactive Web Tool:** Drag & drop your own custom tier list, compare **Overall / Solo / 4-Player Squad** modes, check 4-seat Convoy Truck coverage, share squad links, and export 1600×1000 Discord / 1200×675 Squad PNG cards at **[https://bylab.app/road-to-area-51-tier-list/](https://bylab.app/road-to-area-51-tier-list/)**.
 
 ![Road to Area 51 Class Tier List Preview](assets/tier-list-preview.png)
 
-## All 13 Classes (Verified Dec 14, 2026)
+## All 15 Classes (Update 1 · Verified Dec 16, 2026)
 
 | Class | Cost | Role | Overall | Solo | 4P Squad | Core Ability |
 | :--- | :---: | :--- | :---: | :---: | :---: | :--- |
@@ -14,6 +14,8 @@ Machine-readable dataset (`JSON` & `CSV`) and zero-dependency ESM squad/unlock s
 | **Medic** | 75 Stamps | Support | **S** | B | **S** | 2× revive & heal speed + 2 starting Medkits |
 | **Trucker** | 250 Stamps | Driver | **S** | A | **S** | -30% truck fuel burn, +10 speed, free Gas Can |
 | **Tinfoil** | 250 Stamps | Anti-Alien | **S** | **S** | **S** | Alien wall-scan, better Alien Tech, -25% alien dmg |
+| **Rocket Scientist** | 750 Stamps | Space Key | **S** | A | **S** | Unlocks the secret Rocket / Grey Matter Moon Ending & Space Alien weapons |
+| **Speedster** | 400 Stamps | Speedrun | **S** | **S** | A | High movement & travel speed boost (+20% truck fuel burn) |
 | **Lazarus** | 500 Stamps | Clutch | A | **S** | A | 1× automatic shockwave self-revive per run |
 | **Juggernaut** | 500 Stamps | Tank | A | A | **S** | -50% dmg taken & knockback immune (-10% move speed) |
 | **Sharpshooter** | 250 Stamps | DPS | A | A | A | +25% headshot damage + Scout Rifle (4× Scope) |
